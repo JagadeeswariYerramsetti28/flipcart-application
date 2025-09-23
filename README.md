@@ -1,2 +1,0 @@
-# flipcart-application
-Devops
